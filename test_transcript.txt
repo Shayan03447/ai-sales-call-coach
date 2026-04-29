@@ -1,0 +1,61 @@
+Rep: Hi Maya, thanks for joining today. I’m Alex from PipelinePilot. Before I jump in, could you share what made you take this call?
+
+Customer: Sure. We run a 35-person sales team, and our managers are spending too much time reviewing calls manually. We use Gong right now, but coaching still feels inconsistent. Some reps get detailed feedback, others barely get any.
+
+Rep: That makes sense. So the main issue is saving manager time?
+
+Customer: That is one issue, but the bigger one is consistency. Our newer reps are ramping slowly because every manager gives feedback differently. We also miss common objections across calls.
+
+Rep: Got it. How are you tracking coaching quality today?
+
+Customer: Mostly spreadsheets and notes in Slack. It’s messy. We don’t really have a clean way to know which reps are improving.
+
+Rep: That’s exactly where PipelinePilot helps. It analyzes calls, identifies objections, pain points, next steps, and gives coaching recommendations automatically.
+
+Customer: Sounds useful, but I’m worried it might overlap with Gong. We already pay a lot for Gong, so I don’t want another tool doing the same thing.
+
+Rep: Totally fair. We don’t replace Gong. We sit on top of call recordings and focus specifically on manager-ready coaching summaries and rep improvement plans.
+
+Customer: Okay. Another concern is budget. We probably don’t have room this quarter unless there’s a strong business case.
+
+Rep: Understood. If we can show that managers save five hours per week and reps ramp faster, would that help justify the spend?
+
+Customer: Potentially, yes. But I’d need to see numbers. Our VP Sales will ask for ROI.
+
+Rep: I can send a one-page ROI calculator after this call.
+
+Customer: That would help. Also, how hard is implementation? Our ops team is already overloaded.
+
+Rep: Setup usually takes less than a week. We connect to your call recording platform, configure scorecards, and run a pilot with one team.
+
+Customer: Less than a week sounds good, but I’d want confirmation that it works with our Salesforce setup too.
+
+Rep: Yes, we integrate with Salesforce. I can send documentation and have our solutions engineer join the next call to answer technical questions.
+
+Customer: Good. One more thing: reps can be sensitive about AI reviewing their calls. We don’t want it to feel like surveillance.
+
+Rep: That’s a common concern. Teams usually position it as coaching support, not monitoring. Managers can also customize what gets scored.
+
+Customer: Makes sense. I’d want messaging templates for rolling it out to reps.
+
+Rep: I can include rollout messaging examples in my follow-up.
+
+Customer: Great.
+
+Rep: Based on what you shared, it sounds like the big priorities are consistent coaching, manager time savings, tracking rep improvement, and making sure rollout feels positive for reps.
+
+Customer: Yes, that’s accurate.
+
+Rep: Would it make sense to schedule a 45-minute demo with your VP Sales and RevOps lead next week?
+
+Customer: Yes, next Thursday afternoon could work. I’ll need to check with them.
+
+Rep: Perfect. I’ll send over three things: the ROI calculator, Salesforce integration docs, and rollout messaging examples. I’ll also include a few time options for Thursday.
+
+Customer: Sounds good. If the ROI looks strong and implementation is light, I think this could be worth exploring.
+
+Rep: Great. I’ll send the follow-up by end of day today.
+
+Customer: Thanks, Alex. Talk soon.
+
+Rep: Thanks, Maya.
